@@ -1,27 +1,16 @@
-# 🎵 Carta Musical: Kiseki (Milagro)
+#  Carta Musical: Kiseki 
 
 Una aplicación web interactiva desarrollada con **React.js** para la lectura sincrónica de una adaptación poética de la canción *Kiseki* de GReeeeN. Permite al usuario explorar la letra estrofa por estrofa o activar un modo de sincronización automática en tiempo real con la pista de audio.
 
 ---
 
-## 📋 Tabla de Contenidos
-
-- [🎵 Carta Musical: Kiseki (Milagro)](#-carta-musical-kiseki-milagro)
-  - [📋 Tabla de Contenidos](#-tabla-de-contenidos)
-  - [📌 Descripción del Proyecto](#-descripción-del-proyecto)
-  - [✨ Características Principales](#-características-principales)
-  - [🛠️ Tecnologías Utilizadas](#️-tecnologías-utilizadas)
-  - [📁 Estructura del Proyecto](#-estructura-del-proyecto)
-
----
-
-## 📌 Descripción del Proyecto
+##  Descripción del Proyecto
 
 **Carta Musical** combina la lectura de un poema/adaptación lírica con un reproductor de audio sincronizado. El usuario puede avanzar de forma manual página por página (hasta 21 estrofas) o habilitar el modo de sincronización para que el texto cambie automáticamente según los sellos de tiempo exactos del audio `Kiseki.mp3`.
 
 ---
 
-## ✨ Características Principales
+##  Características Principales
 
 - **Navegación Dual**:
   - **Modo Sincronizado**: Cambia las páginas de texto automáticamente monitoreando `currentTime` de la canción.
@@ -38,7 +27,7 @@ Una aplicación web interactiva desarrollada con **React.js** para la lectura si
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+##  Tecnologías Utilizadas
 
 - **React.js**: Manejo de estado (`useState`), referencias DOM (`useRef`) y efectos de ciclo de vida (`useEffect`)[cite: 8].
 - **Lucide React**: Iconografía dinámica (`Play`, `Pause`, `ExternalLink`, `ChevronDown`, `Clock`, `Radio`)[cite: 8].
@@ -46,7 +35,7 @@ Una aplicación web interactiva desarrollada con **React.js** para la lectura si
 
 ---
 
-## 📁 Estructura del Proyecto
+##  Estructura del Proyecto    
 
 ```text
 carta-musical/
